@@ -24,7 +24,7 @@ CREATE TABLE `users` (
 
   -- Account state
   `email_verified_at` datetime DEFAULT NULL,
-  `discoverable` tinyint(1) NOT NULL DEFAULT 0,                              -- off by default
+  `discoverable` tinyint(1) NOT NULL DEFAULT 0,                              -- lets search engines index the profile; off by default
   `created_at` datetime NOT NULL DEFAULT current_timestamp(),
   `updated_at` datetime NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp(),
 
